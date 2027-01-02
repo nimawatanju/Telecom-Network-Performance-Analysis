@@ -1,5 +1,6 @@
 # Telecom Network Performance Analysis
 
+**Created and developed by Nima Watanju.**
 ## Project Overview
 This project focuses on analyzing telecom network performance, alarm management, site availability, and team performance using SQL and Power BI.
 
