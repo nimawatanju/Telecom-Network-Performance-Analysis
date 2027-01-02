@@ -123,3 +123,17 @@ SQL was used to answer 11 business questions covering:
 This project demonstrates an end-to-end data analytics workflow, from data cleaning and SQL analysis to data modeling, DAX calculations, and interactive Power BI dashboard development.
 
 The analysis provides insights into network availability, alarm patterns, root causes, site performance, and team operations, helping identify areas that require operational attention and improvement.
+
+## Dashboard Screenshots
+
+### Network Performance
+![Network Performance](screenshots/Network_Performance.png)
+
+### Alarm Analysis
+![Alarm Analysis](screenshots/Alarm_Analysis.png)
+
+### Site & Team Performance
+![Site & Team Performance](screenshots/Site_Team_Performance.png)
+
+### About Project
+![About Project](screenshots/About.png)  
